@@ -1,21 +1,21 @@
 # splunk-windows-soc-lab
-Windows Log Monitoring with Splunk & Sysmon
+**Windows Log Monitoring with Splunk & Sysmon**
 Project Overview
 
 Built a basic SIEM home lab to collect and monitor Windows Event Logs and Sysmon logs from a Windows Virtual Machine using Splunk Enterprise.
 
-Lab Architecture
+**Lab Architecture**
 Host Machine: Windows with Splunk Enterprise
 Virtual Machine: Windows
 Log Forwarding: Splunk Universal Forwarder
 Endpoint Monitoring: Sysmon
 SIEM: Splunk Enterprise
 
-Log Flow:
+**Log Flow:**
 
 Windows VM → Universal Forwarder → Splunk Enterprise (Host)
 
-Implementation
+**Implementation**
 Installed Splunk Enterprise on the Windows host machine.
 Installed Splunk Universal Forwarder on the Windows VM.
 Configured log forwarding to the host Splunk instance.
@@ -49,6 +49,6 @@ Screenshots
 
 Add screenshots of your Splunk log ingestion and search results here.
 
-Tools Used
+**Tools Used**
 
 Splunk Enterprise | Universal Forwarder | Sysmon | Windows VM
